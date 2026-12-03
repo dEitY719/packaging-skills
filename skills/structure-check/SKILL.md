@@ -5,6 +5,7 @@ description: >-
   `packaging:structure-refactor` fixes. Use for "check my claude-plugin
   repo structure", "/packaging:structure-check". Not SKILL.md
   (`authoring:skill-check`) or shell (`authoring:sh-check`).
+disable-model-invocation: true
 license: MIT
 compatibility:
   tools: Read, Glob, Grep, Bash
