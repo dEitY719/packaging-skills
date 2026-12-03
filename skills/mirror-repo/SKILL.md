@@ -6,6 +6,7 @@ description: >-
   push. Use for "외부 레포 GHES로 미러링해", "GHES에 레포 복사",
   "mirror repo to GHES", "/packaging:mirror-repo --upstream <url> --origin <url>".
   New mirrors only.
+disable-model-invocation: true
 license: MIT
 compatibility:
   tools: Read, Bash

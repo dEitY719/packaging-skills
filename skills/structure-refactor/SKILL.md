@@ -5,6 +5,7 @@ description: >-
   layout. Dry-run unless `--apply`. Use for "fix my claude-plugin repo
   structure", "/packaging:structure-refactor". Edits —
   `packaging:structure-check` only audits.
+disable-model-invocation: true
 license: MIT
 compatibility:
   tools: Read, Glob, Grep, Write, Edit, Bash
