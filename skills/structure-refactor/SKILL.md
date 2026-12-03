@@ -27,8 +27,7 @@ its content verbatim, then stop. No filesystem changes.
 
 ## Step 1: Parse Args + Resolve Path
 
-Positional `[repo-path]` (default = current dir). Full flag table:
-`references/help.md`. In short:
+Positional `[repo-path]` (default = current dir). Full flag table: `references/help.md`. In short:
 
 - `--apply` — execute changes. Absent → dry-run (plan only, no writes).
 - `--mandatory` / `--mp` (default scope) — M1-M10 only; `--recommended` /
